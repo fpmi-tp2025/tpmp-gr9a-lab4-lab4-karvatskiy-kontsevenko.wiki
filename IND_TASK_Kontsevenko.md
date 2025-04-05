@@ -36,7 +36,7 @@
 
 ### Диаграммы деятельности
 #### 1. Аутентификация
-![AuthActivity]()  
+![AuthActivity](https://github.com/user-attachments/assets/2020db3f-ab13-457c-bdea-567fd6ab8239)  
 **Описание**: Процесс входа в систему.
 
 #### 2. CRUD школьника
