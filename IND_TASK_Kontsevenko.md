@@ -1,5 +1,3 @@
-# Главная страница (Home)
-
 ## Концевенко Алексей Витальевич - Задание 1
 ### Описание задачи из ЛР3
 #### Задание 2  
@@ -40,17 +38,16 @@
 **Описание**: Процесс входа в систему.
 
 #### 2. CRUD школьника
-![CrudActivity]()  
+![CrudActivity](https://github.com/user-attachments/assets/88da4d35-f20c-47ec-9c72-68265eb56dfc)  
 **Описание**: Операции создания, чтения, обновления и удаления записей.
 
 ### Диаграммы классов
 #### 1. Аутентификация
-![AuthClass]()  
+![AuthClass](https://github.com/user-attachments/assets/5f4c2d7b-f1a0-46a9-8c08-4f697a84428e)  
 **Описание**: Классы `User`, `AuthService`.
 
 #### 2. Основные сущности
-![ClassDiagram]()  
-
+![ClassDiagram](https://github.com/user-attachments/assets/5fe66a32-1c16-46c0-8983-4c1698ff5e35)  
 **Описание**:  
 - `Школьник` (поля: id, фамилия, имя и т.д.)  
 - `Школа` (id, название, описание)  
