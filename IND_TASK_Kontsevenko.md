@@ -55,11 +55,11 @@
 
 ### Диаграммы последовательности
 #### 1. Вход в систему
-![AuthSequence]()  
+![AuthSequence](https://github.com/user-attachments/assets/53c6feb0-9391-4988-8d3a-a525e30e2f64)  
 **Описание**: Взаимодействие пользователя, интерфейса и БД.
 
 #### 2. Добавление школьника
-![AddStudentSequence]()  
+![AddStudentSequence](https://github.com/user-attachments/assets/a5b60ee8-1661-485c-9f1e-5a824f3d1611)  
 **Описание**: Проверка прав, сохранение в БД.
 
 ### Диаграмма компонентов
