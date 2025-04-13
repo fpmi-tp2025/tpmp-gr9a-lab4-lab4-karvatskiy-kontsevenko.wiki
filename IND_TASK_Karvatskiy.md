@@ -51,3 +51,4 @@
 Для CRUD товаров (пример добавления):
 
 ## 3.5 Диаграмма компонентов
+![component_diagram drawio](https://github.com/user-attachments/assets/a255dfb6-8e2e-41b2-b6ae-f16a4887f337)
