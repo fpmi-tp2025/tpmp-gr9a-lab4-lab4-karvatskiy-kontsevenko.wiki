@@ -41,10 +41,10 @@
 Диаграмма деятельности "CRUD товара":\
 ![activity_diagram drawio (1)](https://github.com/user-attachments/assets/d908bc62-390b-4ad7-a2c5-49b860f56842)\
 ## 3.3 Диаграммы классов
-Для аутентификации:
-
-Для товаров:
-
+Для аутентификации:\
+![class_diagram drawio](https://github.com/user-attachments/assets/d708be35-8278-425e-adc2-65ea45a0c641)\
+Для товаров:\
+![class_diagram drawio (1)](https://github.com/user-attachments/assets/e09de7e0-e88f-4512-9e61-b7fbcb067005)\
 ## 3.4 Диаграммы последовательности
 Для аутентификации:
 
